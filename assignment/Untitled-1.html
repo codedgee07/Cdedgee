@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html>
+<html lang="en">
+    <meta charset="UTF-8">
+    <viewport content="width=device-width, initial-scale=1.0">
+    <head>
+        <title>INVEST@NEWS</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: bisque;
+                margin: 0;
+                padding: 0;
+                color: #333;  
+                line-height: 1.6;
+                display: flex;
+                flex-direction: column;
+                min-height: 100vh;
+            }
+            .header {
+                background-color: #333;
+                color: white;
+                padding: 20px;
+                text-align: center;
+                text-shadow: #444;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                position: relative;
+                top: 0;
+                width: 100%;
+                z-index: 1000;
+            }
+            .navbar {
+                display: flex;
+                justify-content: center;
+                background-color: #444;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+                position: sticky;
+                top: 0;
+                width: 100%;
+                z-index: 1000;
+            }
+            .navbar a {
+                color: white;
+                padding: 14px 20px;
+                text-decoration: none;
+            }
+            .navbar a:hover {
+                background-color: #555;
+            }
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 20px;
+                background-color: #fff;
+                box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+            }
+            .articles-flex {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                justify-content: space-between;
+            }
+            .article {
+                flex: 1;
+                min-width: 300px;
+                background-color: #f9f9f9;
+                padding: 20px;
+                border-radius: 5px;
+                box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            }
+            .article h2 {
+                color: #333;
+            }
+            .date {
+                font-size: 14px;
+                color: #666;
+                margin-bottom: 20px;
+            }
+            footer {
+                text-align: center;
+                padding: 10px 0;
+                background-color: #333;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>INVEST@NEWS</h1>
+            <p>Your source for the latest investment news and insights.</p>
+        </div>
+        <nav class="navbar">
+            <a href="#">HOME</a>
+            <a href="#">ABOUT</a>
+            <a href="#">CONTACT</a>
+        </nav>
+        <div class="container">
+            <h1>Investment News Blog</h1>
+            <div class="date">August 5, 2025</div>
+            <div class="articles-flex">
+                <div class="article">
+                    <h2>Global Markets Show Signs of Recovery</h2>
+                    <p>
+                        After months of volatility, global stock markets are showing signs of recovery. Investors are optimistic as major indices climb, driven by strong earnings reports and renewed confidence in economic growth. Experts advise caution, however, as inflation and geopolitical tensions remain key risks.
+                    </p>
+                </div>
+                <div class="article">
+                    <h2>Tech Stocks Lead the Way</h2>
+                    <p>
+                        Technology companies continue to outperform other sectors, with several leading firms reporting record profits. Investment in AI and cloud computing is fueling growth, making tech stocks a popular choice for both institutional and retail investors.
+                    </p>
+                </div>
+                <div class="article">
+                    <h2>Tips for New Investors</h2>
+                    <p>
+                        For those new to investing, experts recommend starting with diversified portfolios and focusing on long-term growth. Staying informed and understanding market trends can help investors make smarter decisions and avoid common pitfalls.
+                    </p>
+                </div>
+            </div>
+        </div>
+        <footer>
+            <p>&copy; 2025 INVEST@NEWS. All rights reserved.</p>
+        </footer>
+    </body>
+</html>
